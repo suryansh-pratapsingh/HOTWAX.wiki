@@ -2,4 +2,45 @@
 - AN ENTITY NAMED PROPERTY MANAGEMENT DIVISION CAN BE A SUPPLIER TO THE PRODUCT SALES DIVISION AND THE PROPERTY MANAGEMENT DIVISION CAN BE A CUSTOMER TO THE PRODUCT SALES DIVISION SO THIS CAN LEAD TO DATA REDUNDANCY AND CAUSE INCONSISTENCY 
 - IT HAS LEGAL(FEDERAL TAX ID, CORPORATION, GOVERNMENT AGENCY) AND INFORMAL (TEAM, FAMILY, OTHER INFORMAL ORG) 
 - A legal organization is the only type of organization that may be a party to a contract.
+- This model reduces redundancy because the organization's information is
+stored only once, as opposed to storing this information redundantly in a cus-
+tomer entity, a supplier entity, a department entity, or any other entity storing
+organization information. AND WE CAN DEFINE ITS ROLE AND CHANGE IT WITH TIME USING ASSOCIATIVE ENTITY
+
+# person
+- people can also have different roles which may change over time and creating the same entity  for them will lead to the same problem of data redundancy and inconsistency 
+- for eg, John was a contract labor and then became an employee 
+- also one person may have two different roles at same time 
+- eg Shirley Jones is an employee and manager of the transportation divi-
+sion.She is also considered a customer of the supplies division
+- party role will take care to solve this problem 
+# Person—Alternate Model
+- in this model we gather all the common attributes in one entitty and keep that attribute which is changing in other entity with the range of date to have history and other entity to have the exact description                                                                                                                                                                                              
+-a tilde ("~")
+across the relationship line indicates that the inherited foreign key is part of
+the primary key of the child entity. For instance, the tildes ("~") across the
+relationship lines in the top left corner of Figure 2.2b indicate that the party id and marital status type id are part of the MARITAL STATUS entity primary key
+- The PERSON NAME entity stores the name and the time period during which it
+is valid, and the PERSON NAME TYPE entity maintains the type of name it is, the PERSON NAME TYPE description
+may be "first" or "last."
+- one sigle place to store data can lead to consistent database
+# party
+-If person and organization who serve similar role were modeled  as completely separate entities, the data model would be more complex. so we group them in on single entity and called party
+-transaction that involved either a person or an organization would need two
+relationships: one to the person entity and one to the organization entity. Fur-
+thermore, these relationships are mutually exclusive and thus would require an
+exclusive arc
+- a sales order could be placed by a person or an organization, but a single salesorder cannot be placed by both a person and an organization at the same time.
+- PARTY entity will enable storage
+of some of the common characteristics and relationships that people and orga-
+nizations share.
 - 
+
+
+
+
+
+
+
+
+
