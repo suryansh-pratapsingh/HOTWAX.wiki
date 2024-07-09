@@ -1,0 +1,33 @@
+# Organization
+- A group of people who have an informal and formal association.
+- An entity named Property Management Division can be a supplier to the Product Sales Division, and the Property Management Division can be a customer to the Product Sales Division. This can lead to data redundancy and cause inconsistency.
+- It has legal (Federal Tax ID, Corporation, Government Agency) and informal (Team, Family, Other Informal Org) associations.
+- A legal organization is the only type of organization that may be a party to a contract.
+- This model reduces redundancy because the organization's information is stored only once, as opposed to storing this information redundantly in a customer entity, a supplier entity, a department entity, or any other entity storing organization information. We can define its role and change it over time using an associative entity.
+
+# Person
+- People can also have different roles which may change over time, and creating the same entity for them will lead to the same problem of data redundancy and inconsistency.
+  - For example, John was a contract laborer and then became an employee.
+  - Also, one person may have two different roles at the same time.
+  - For example, Shirley Jones is an employee and manager of the transportation division. She is also considered a customer of the supplies division.
+- The party role will help solve this problem.
+
+# Person—Alternate Model
+- In this model, we gather all the common attributes in one entity and keep the attribute which is changing in another entity with the range of date to have history and another entity to have the exact description.
+  - A tilde ("~") across the relationship line indicates that the inherited foreign key is part of the primary key of the child entity. For instance, the tildes ("~") across the relationship lines in the top left corner of Figure 2.2b indicate that the party ID and marital status type ID are part of the MARITAL STATUS entity primary key.
+  - The PERSON NAME entity stores the name and the time period during which it is valid, and the PERSON NAME TYPE entity maintains the type of name it is. The PERSON NAME TYPE Description may be "first" or "last."
+  - One single place to store data can lead to a consistent database.
+
+# Party
+- If a person and organization who serve similar roles were modeled as completely separate entities, the data model would be more complex. So we group them in a single entity called PARTY.
+  - A transaction that involves either a person or an organization would need two relationships: one to the person entity and one to the organization entity. Furthermore, these relationships are mutually exclusive and thus would require an exclusive arc.
+  - A sales order could be placed by a person or an organization, but a single sales order cannot be placed by both a person and an organization at the same time.
+- The PARTY entity will enable storage of some of the common characteristics and relationships that people and organizations share.
+  - Minority Classification includes "minority-owned business," "8A."
+  - These categorizations of parties can be used to determine if there are any special business considerations for parties, special pricing arrangements, or special terms based on the type of party. It is also a mechanism for classifying businesses into types of industries for market segmentation and targeting marketing efforts. A from date and thru date are included so history can be tracked because it is possible for the definition to change over time (e.g., businesses may "graduate" from the 8A (minority startup) program).
+- A many-to-many relationship can exist between PARTY and PARTY TYPE, so there can be people who have various categories they fall into.
+
+# Party Roles
+- PARTY may play many roles over time or at the same time, creating the need to define the information about each role.
+  - The PARTY entity defines the nature of the party, which will not change over time. The PARTY TYPE classifies the party into certain categories. The PARTY ROLE entity defines how a party acts or, in other words, what roles the party plays in the context of the enterprise's environment.
+  - There may be certain information related to a party that applies only to a specific role. For example, EMPLOYMENT with a "from date" and "start date" is specifically related to the role of an employee.
