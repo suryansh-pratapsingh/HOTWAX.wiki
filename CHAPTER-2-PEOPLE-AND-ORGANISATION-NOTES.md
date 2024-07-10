@@ -36,9 +36,26 @@ shipped (SHIP TO CUSTOMER, or used (END USER CUSTOMER) products
 (either goods or services) from the enterprise
 - shareholder and prospect can be both organisations and people so they are outside 
 # organization role
-- 
+- just read the para
+# common party role subtypes
+- provide a list of common subtypes used
+in most enterprises, and it should be understood that each enterprise may mod-
+ify this list of subtypes to suit its own specific needs.
+# Should Roles Be Defined at the Time of the Transaction?
+- there are some relationship-independent roles like doctor and notary and prospect which do not depend on the existence of any other party or occurrence of any transaction whereas there are some roles that are dependent on the existence of any other party or occurrence of any transaction like parent organization who need a subsidiary party and customer who need a transaction like shipment to occur 
+# Party Role Example
 
+# Role Types Throughout This Book
 
+# Party Relationship
+- a person or organization may play any number of roles
+such as a customer, supplier, employer, or subsidiary. Many roles that a party
+plays make sense only in relation to another party. If ACME Company is a cus-
+tomer, is it a customer of ABC
+- Customer relationship management systems fail cause they associate information like statuses, priorities,
+notes, and certain dates directly to contact entity (table) which are not related to a "contact"; they are related to a rela-
+tionship between two parties
+-
 
 
 
