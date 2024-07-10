@@ -55,9 +55,25 @@ tomer, is it a customer of ABC
 - Customer relationship management systems fail cause they associate information like statuses, priorities,
 notes, and certain dates directly to contact entity (table) which are not related to a "contact"; they are related to a rela-
 tionship between two parties
--
-
-
+- customer can be of multiple internal organisation and vice vera for that many to many we have customer relationships and same for employee and internal organisation we have employment
+- The ORGANIZATION ROLLUP associative entity shows that each ORGANI-
+ZATION UNIT may be within one or more ORGANIZATION UNITs same condition will arise for department and division and if we don't have party relationship entity it will leads to many to many entity relationship
+# Party Relationship Information
+- PARTY RELATIONSHIPS have other information associated with them, as
+- priority Type prioratise the relationships example 1st 2nd 3rd
+- PARTY RELATIONSHIP STATUS TYPE - active inactive
+- " Each COMMUNICATION EVENT records any type of
+contact between parties within a relationship—for example, phone calls, meet-
+ings, e-mails,
+# Status Types
+- there will be many statuses for many entities through-
+out the data models—for example, ORDER STATUS, SHIPMENT STATUS,
+WORK EFFORT STATUS, and so on. The PARTY RELATIONSHIP STATUS
+TYPE is shown as a subtype of STATUS TYPE
+# Party Contact Information
+- there can be some extra information associated with the contact info to tackle it we need this
+# Postal Address Information
+- 
 
 
 
