@@ -40,5 +40,3 @@ ious products. The subtype UPCA stands for Universal Product Code—Ameri-
 can and is a mechanism for identifying products within America UPCE (Universal Product Code—European) is a mechanism for identifying products
 in Europe. ISBN (International Standard Book Number) is a mechanism to
 identify specific books throughout the world.
-- 
-- 
