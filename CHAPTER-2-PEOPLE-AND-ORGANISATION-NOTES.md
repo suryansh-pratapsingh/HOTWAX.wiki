@@ -73,8 +73,21 @@ TYPE is shown as a subtype of STATUS TYPE
 # Party Contact Information
 - there can be some extra information associated with the contact info to tackle it we need this
 # Postal Address Information
-- 
-
+# graphical boundary
+# Party Contact Mechanism- Telecommunications Numbers and Electronic Addresses
+- Each CONTACT MECHANISM may be the way to contact a particular
+PARTY. The intersection entity PARTY CONTACT MECHANISM shows which
+contact mechanisms are related to which parties. The CONTACT MECHANISM
+TYPE entity maintains allowable values for different types of contact mecha-
+nisms, for example, "phone," "mobile phone," "fax number," "e-mail address,"
+and so on.
+_ ELECOMMUNICATIONS NUMBER
+includes any access via telecommunications lines such as phones, faxes,
+modems, pagers, and cellular numbers. ELECTRONIC ADDRESS includes any
+access via services like the Internet or other electronic mail services.
+The CONTACT MECHANISM TYPE entity shows all the possible values for
+types of contact mechanism. Examples include "phone," "fax," "modem,"
+# Contact Mechanism Purpose
 
 
 
