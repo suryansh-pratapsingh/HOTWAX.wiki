@@ -171,4 +171,24 @@ ered in Chapter 4
 
 # Pricing Subtypes
 
+# Price Component Attributes anD Relationship to Product or Product Feature
+
+- percent attribute that
+can be used to record discounts or quantity breaks. Each PRICE COMPONENT
+stores a value in either the price attribute or the percent attribute but not both.
+
+- The comment allows each price component to be annotated, for example,
+"special discount provided to increase sales."
+
+# pricing factor
+
+-The PARTY TYPE
+relationship allows pricing to be dependent on the classifications of the party
+buying the goods such as special pricing for minority parties or governmental
+organizations.
+
+- , the BASE PRICE may be dependent on the
+type of enterprise that purchases the product, which is why there is an optional
+relationship to the PARTY TYPE entit
+
 - 
